@@ -1,0 +1,2 @@
+projectGuide writing requirements/guidelines:
+1. Always write in markdown format with headers and bullet points. Be concise but thorough. Include sections for: Project Overview, Current Status, Architecture, Key Files, Known Issues, and Next Steps. 
